@@ -1057,6 +1057,7 @@ _Libraries that handle security, authentication, authorization or session manage
 - [Certificate Ripper](https://github.com/Hakky54/certificate-ripper) - CLI tool and library for extracting and exporting server certificates from HTTPS endpoints.
 - [Dependency-Track](https://github.com/DependencyTrack/dependency-track) - Software composition analysis platform for identifying supply-chain risk.
 - [OWASP Dependency-Check](https://github.com/dependency-check/DependencyCheck) - Detects publicly disclosed vulnerabilities contained within a project's dependencies.
+- [Deptools](https://deptools.io) - Health scores for every dependency of Maven, Gradle and sbt projects (security, licenses, maintainability, activity, popularity, community), with CycloneDX SBOM export. Commercial SaaS with a free tier for public repositories.
 - [Cryptomator](https://github.com/cryptomator/cryptomator) - Multiplatform, transparent, client-side encryption of files in the cloud.
 - [jjwt](https://github.com/jwtk/jjwt) - JSON web token for Java and Android.
 - [jwt-java](https://github.com/BastiaanJansen/jwt-java) - Easily create and parse JSON Web Tokens and create customized JWT validators using a fluent API.
