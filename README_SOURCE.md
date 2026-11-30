@@ -339,6 +339,7 @@ _Everything that simplifies interactions with the database._
 - [Xodus](https://github.com/JetBrains/xodus) - Highly concurrent transactional schema-less and ACID-compliant embedded database.
 - [CosId](https://github.com/Ahoo-Wang/CosId) - Universal, flexible, high-performance distributed ID generator.
 - [Apache ShardingSphere](https://github.com/apache/shardingsphere) - Distributed SQL transaction & query engine that allows for data sharding, scaling, encryption, and more on any database.
+- [LineSQL](https://github.com/jarredhj0214/linesql) - JVM-native SQL parser that extracts table and column lineage, clause-level column usage, and diagnostics from multi-dialect SQL scripts.
 
 ### Date and Time
 
