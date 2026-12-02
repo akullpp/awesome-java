@@ -1002,6 +1002,7 @@ _Frameworks specifically for creating RESTful services._
 - [OfficeFloor](https://github.com/officefloor/OfficeFloor) - Spring Boot add-on that adds explicit function orchestration to REST endpoints, with each endpoint's steps, branches and error flows in one YAML file whose directory path maps to the URL.
 - [RESTEasy](https://github.com/resteasy/resteasy) - Fully certified and portable implementation of the JAX-RS specification.
 - [RestExpress](https://github.com/RestExpress/RestExpress) - Thin wrapper on the JBoss Netty HTTP stack that provides scaling and performance.
+- [RESTHeart](https://github.com/SoftInstigate/restheart) - Framework for backends on MongoDB that serves REST, GraphQL and WebSocket APIs declared without code, and runs custom services as plugins that AI agents can also call through MCP.
 - [Restlet Framework](https://github.com/restlet/restlet-framework-java) - Pioneering framework with powerful routing and filtering capabilities, and a unified client and server API.
 - [Spark](https://github.com/sparkjavateam/spark) - Sinatra inspired framework.
 - [springdoc-openapi](https://github.com/springdoc/springdoc-openapi) - Automates the generation of API documentation using Spring Boot projects.
