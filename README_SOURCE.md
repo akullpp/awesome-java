@@ -84,6 +84,7 @@ _Tools that handle the build cycle and dependencies of an application._
 - [Jib](https://github.com/GoogleContainerTools/jib) - Builds optimized container images for Java applications without a Docker daemon.
 - [Javadoc Publisher](https://github.com/MathieuSoysal/Javadoc-publisher.yml) - Generate Javadoc from your maven/gradle project and deploy it automatically on GitHub Page.
 - [jar-cart](https://github.com/Sudhanshu-Ambastha/jar-cart) - A modern, zero-configuration package manager and runner for the Java ecosystem written in Go, focusing on developer productivity and build speed.
+- [Maven Central MCP](https://github.com/theluckystrike/maven-central-java-ecosystem-mcp) - Model Context Protocol server for searching Maven Central artifacts, inspecting POM versions, and checking Java dependency metadata.
 - [Maven Wrapper](https://github.com/apache/maven-wrapper) - Analogue of Gradle Wrapper for Maven, allowing projects to build without a preinstalled Maven.
 - [Polyglot for Maven](https://github.com/takari/polyglot-maven) - Extensions for Maven 3.3.1+ that allows writing the POM model in dialects other than XML.
 - [ReleaseRun](https://github.com/Releaserun/releaserun-cli) - Dependency health checker for pom.xml and Gradle projects that scans for CVEs and outdated packages.
