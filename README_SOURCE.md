@@ -320,6 +320,7 @@ _Everything that simplifies interactions with the database._
 - [MariaDB4j](https://github.com/vorburger/MariaDB4j) - Launcher for MariaDB that requires no installation or external dependencies.
 - [Modality](https://github.com/arkanovicz/modality) - Lightweight ORM with database reverse engineering features.
 - [MongoDB Java Driver](https://github.com/mongodb/mongo-java-driver) - Official synchronous, asynchronous and reactive Java drivers for MongoDB.
+- [Nitrite](https://github.com/nitrite/nitrite-java) - Embedded NoSQL document store with indexing, full-text search, transactions and encryption, in-memory or file-based, that also runs on Android.
 - [ObjectBox](https://github.com/objectbox/objectbox-java) - Embedded object and vector database for Java and Android.
 - [Open J Proxy](https://github.com/Open-J-Proxy/ojp) - Type 3 JDBC driver and Layer 7 proxy server for decoupling applications from relational database connection management.
 - [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) - LDAPv3 compliant directory service, developed for the Java platform, providing a high performance, highly available, and secure store for the identities.
