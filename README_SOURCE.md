@@ -548,6 +548,7 @@ _Libraries to create modern graphical user interfaces._
 - [FlatLaf](https://github.com/JFormDesigner/FlatLaf) - Modern Swing Look and Feel with Darcula and IntelliJ themes.
 - [ControlsFX](https://github.com/controlsfx/controlsfx) - UI controls and components that complement JavaFX.
 - [JavaFX](https://github.com/openjdk/jfx) - Successor of Swing.
+- [QtJambi](https://www.qtjambi.io/) - Java and Kotlin bindings for the Qt framework, with Qt Widgets and QML on desktop and Android.
 - [Scene Builder](https://github.com/gluonhq/scenebuilder) - Visual layout tool for JavaFX applications.
 - [SnapKit](https://github.com/reportmill/SnapKit) - Modern Java UI library for both desktop and web.
 - [Sierra](https://github.com/HTTP-RPC/Sierra) - Lightwieght declarative DSL for rapid development of Swing applications.
