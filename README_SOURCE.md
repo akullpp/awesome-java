@@ -550,7 +550,7 @@ _Libraries to create modern graphical user interfaces._
 - [JavaFX](https://github.com/openjdk/jfx) - Successor of Swing.
 - [Scene Builder](https://github.com/gluonhq/scenebuilder) - Visual layout tool for JavaFX applications.
 - [SnapKit](https://github.com/reportmill/SnapKit) - Modern Java UI library for both desktop and web.
-- [Sierra](https://github.com/HTTP-RPC/Sierra) - Lightwieght declarative DSL for rapid development of Swing applications.
+- [Sierra](https://github.com/HTTP-RPC/Sierra) - Lightweight declarative DSL for rapid development of Swing applications.
 - [SWT](https://github.com/eclipse-platform/eclipse.platform.swt) - Graphical widget toolkit.
 
 ### High Performance
