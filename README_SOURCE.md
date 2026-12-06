@@ -742,6 +742,7 @@ _Everything else._
 
 - [JBake](https://github.com/jbake-org/jbake) - Static website generator.
 - [JObfuscator](https://www.pelock.com/products/jobfuscator) - Source code obfuscator.
+- [rulii](https://github.com/algox/rulii) - Rule engine with rules written in plain Java or XML, grouped into rule sets and rule flows, plus validation rules.
 - [yGuard](https://github.com/yWorks/yGuard) - Obfuscation via renaming and shrinking.
 
 ### Mobile Development
