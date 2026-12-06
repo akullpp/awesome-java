@@ -1340,6 +1340,7 @@ _Active discussions._
 _Guides, tutorials, examples and practical references for Java developers._
 
 - [Design Patterns](https://github.com/iluwatar/java-design-patterns) - Implementation and explanation of the most common design patterns.
+- [DiffDojo Java Code Review Practice](https://app.diffdojo.com/java) - Java pull requests with planted bugs for review practice.
 - [FizzBuzz Enterprise Edition](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) - No-nonsense implementation of FizzBuzz made by serious businessmen for serious business purposes. (No explicit license)
 - [Google Java Style](https://google.github.io/styleguide/javaguide.html)
 - [Java Algorithms and Clients](https://algs4.cs.princeton.edu/code)
