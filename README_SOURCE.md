@@ -1251,6 +1251,7 @@ _Libraries which provide general utility functions._
 - [spring-chain-of-responsibility](https://github.com/evmetatron/spring-chain-of-responsibility) - Autowires Spring Boot beans into a Chain of Responsibility via `@Order` and `@ChainNext`, no manual wiring.
 - [Underscore-java](https://github.com/javadev/underscore-java) - Port of Underscore.js functions.
 - [Zip4j](https://github.com/srikanth-lingala/zip4j) - Reads, writes, encrypts and streams ZIP files.
+- [css-inline](https://github.com/Stranger6667/css-inline/tree/master/crates/css-inline-java) - Inlines CSS into HTML `style` attributes for emails, with a Rust core bundled as native libraries in the JAR.
 
 ### Version Managers
 
