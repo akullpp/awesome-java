@@ -411,6 +411,7 @@ _Libraries and frameworks for writing distributed and fault-tolerant application
 - [JGroups](https://github.com/belaban/JGroups) - Toolkit for reliable messaging and cluster creation.
 - [resilience4j](https://github.com/resilience4j/resilience4j) - Functional fault tolerance library.
 - [ScaleCube Services](https://github.com/scalecube/scalecube-services) - Embeddable Cluster-Membership library based on SWIM and gossip protocol.
+- [Semantic Resilience](https://github.com/Vicente-MD/jev-resilience) - Spring WebFlux starter that detects silent failures in HTTP 200 response bodies and turns them into exceptions for circuit breakers.
 
 ### Distributed Transactions
 
