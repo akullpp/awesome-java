@@ -289,7 +289,7 @@ _Efficient and specific data structures._
 
 _Everything that simplifies interactions with the database._
 
-- [Actual Schema Gradle Plugin](https://github.com/YRashid/actual-schema-gradle-plugin) - Generates PostgreSQL schema DDL from Liquibase migrations using Testcontainers.
+- [Actual Schema](https://github.com/YRashid/actual-schema) - Gradle and Maven plugins that apply Liquibase migrations and write the resulting PostgreSQL schema to a single `schema.sql` file.
 - [Apache Calcite](https://github.com/apache/calcite) - Dynamic data management framework. It contains many of the pieces that comprise a typical database management system.
 - [Apache Cassandra](https://github.com/apache/cassandra) - Distributed wide-column database with linear scalability and fault tolerance.
 - [Apache Doris](https://github.com/apache/doris) - Distributed SQL database for real-time analytics.
