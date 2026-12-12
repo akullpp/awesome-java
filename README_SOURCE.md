@@ -716,7 +716,7 @@ _Tools that help send messages between clients to ensure protocol independency._
 - [Hermes](https://github.com/allegro/hermes) - Fast and reliable message broker built on top of Kafka.
 - [HiveMQ MQTT Client](https://github.com/hivemq/hivemq-mqtt-client) - Reactive and blocking Java client for MQTT 3.1.1 and MQTT 5.
 - [JeroMQ](https://github.com/zeromq/jeromq) - Implementation of ZeroMQ.
-- [OpenBroker](https://github.com/sudoitir/openbroker) - Framework-free Java API with JDBC-style drivers to inspect and operate Apache Kafka, RabbitMQ and ActiveMQ Artemis, each proven by a conformance kit against a real broker.
+- [OpenBroker](https://github.com/sudoitir/openbroker) - Java API with JDBC-style drivers for Apache Kafka, RabbitMQ and ActiveMQ Artemis, with a conformance kit that tests each driver against a real broker.
 - [RabbitMQ Java client](https://github.com/rabbitmq/rabbitmq-java-client) - RabbitMQ client.
 - [Pushy](https://github.com/jchambers/pushy) - Java library for sending Apple Push Notification service messages.
 - [Simple Java Mail](https://github.com/bbottema/simple-java-mail) - Mailing with a clean and fluent API.
