@@ -797,6 +797,7 @@ _Libraries that specialize in processing text._
 
 - [Apache OpenNLP](https://github.com/apache/opennlp) - Toolkit for machine-learning-based natural language processing.
 - [CoreNLP](https://github.com/stanfordnlp/CoreNLP) - Provides a set of fundamental tools for tasks like tagging, named entity recognition, and sentiment analysis.
+- [DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator) - Answers yes/no and pick-one questions about English text with a small local model in a native library, through a Java API.
 - [DKPro](https://github.com/dkpro/dkpro-core) - Collection of reusable NLP tools for linguistic pre-processing, machine learning, lexical resources, etc.
 - [Hypherator](https://github.com/ejossev/hypherator-java) - Java hyphenation library with iterator-like interface. Can be used out-of-the box - dictionaries for multiple languages are bundled in.
 - [LingPipe](https://alias-i.com/lingpipe/) - Toolkit for tasks ranging from POS tagging to sentiment analysis.
