@@ -210,6 +210,12 @@ _Tools that generate patterns for repetitive code in order to reduce verbosity a
 - [SpringBoot Generator](https://www.springboot-generator.com) - Browser-based generator producing a Spring Boot CRUD REST API and an optional Angular or React frontend as separately deployable projects, including n-ary association entities. Commercial with a free tier.
 - [Telosys](https://www.telosys.org/) - Java code-generation toolkit with a CLI and model-driven template engine. <!-- github: telosys-tools-bricks/telosys-cli, telosys-tools-bricks/telosys-tools-generator -->
 
+### Combinatorics
+
+_Libraries for generating, counting, ranking and unranking combinatorial structures._
+
+- [JNumberTools](https://github.com/deepeshpatel/jnumbertools) - Java library for generating, counting, ranking and unranking permutations, combinations, Cartesian products, subsets, derangements and integer partitions.
+
 ### Compiler-compiler
 
 _Frameworks that help to create parsers, interpreters or compilers._
