@@ -74,7 +74,7 @@ _Tools that handle the build cycle and dependencies of an application._
 
 - [Apache Maven](https://github.com/apache/maven) - Declarative build and dependency management that favors convention over configuration. It might be preferable to Apache Ant, which uses a rather procedural approach and can be difficult to maintain.
 - [Bazel](https://github.com/bazelbuild/bazel) - Tool from Google that builds code quickly and reliably.
-- [Buck2](https://github.com/facebook/buck2) - Encourages the creation of small, reusable modules consisting of code and resources.
+- [Buck2](https://github.com/meta/buck2) - Encourages the creation of small, reusable modules consisting of code and resources.
 - [Dependency Analysis Gradle Plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) - Analyzes JVM and Android builds and recommends dependency and plugin changes.
 - [Docker Maven Plugin](https://github.com/fabric8io/docker-maven-plugin) - Builds and runs Docker images from Maven.
 - [Eclipse JKube](https://github.com/eclipse-jkube/jkube) - Maven and Gradle plugins for building and deploying Java applications on Kubernetes.
@@ -152,16 +152,16 @@ _Tools that provide metrics and quality measurements._
 - [Checkstyle](https://github.com/checkstyle/checkstyle) - Static analysis of coding conventions and standards.
 - [Error Prone](https://github.com/google/error-prone) - Catches common programming mistakes as compile-time errors.
 - [Error Prone Support](https://github.com/PicnicSupermarket/error-prone-support) - Error Prone extensions: extra bug checkers and a large battery of Refaster templates.
-- [Infer](https://github.com/facebook/infer) - Modern static analysis tool for verifying the correctness of code.
+- [Infer](https://github.com/meta/infer) - Modern static analysis tool for verifying the correctness of code.
 - [JSpecify](https://github.com/jspecify/jspecify) - Standardized nullness annotations designed to work uniformly across various Java IDEs, compilers, and static analysis tools.
 - [Modernizer](https://github.com/gaul/modernizer-maven-plugin) - Detect uses of legacy Java APIs.
 - [Mutability Detector](https://github.com/MutabilityDetector/MutabilityDetector) - Reports whether instances of a given class are immutable.
-- [NullAway](https://github.com/uber/NullAway) - Eliminates NullPointerExceptions with low build-time overhead.
+- [NullAway](https://github.com/apache/nullaway) - Eliminates NullPointerExceptions with low build-time overhead.
 - [OpenRewrite](https://github.com/openrewrite/rewrite) - Automates large-scale source-code refactoring through reusable recipes.
 - [OpenTaint](https://github.com/seqra/opentaint) - Interprocedural taint analyzer for Java and Spring applications with reusable security rules and dependency models.
 - [PMD](https://github.com/pmd/pmd) - Source code analysis for finding bad coding practices.
 - [RealDiff](https://github.com/issacnitin/RealDiff) - Compares runtime method arguments and return values across Git revisions by running existing Maven or Gradle tests.
-- [RefactorFirst](https://github.com/jimbethancourt/RefactorFirst) - Identifies and prioritizes God Classes and Highly Coupled classes.
+- [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) - Identifies and prioritizes God Classes and Highly Coupled classes.
 - [SonarJava](https://github.com/SonarSource/sonar-java) - Static analyzer for SonarQube & SonarLint. (LGPL-3.0-only)
 - [Spoon](https://github.com/INRIA/spoon) - Library for analyzing and transforming Java source code.
 - [Spotbugs](https://github.com/spotbugs/spotbugs) - Static analysis of bytecode to find potential bugs.
@@ -417,7 +417,7 @@ _Libraries and frameworks for writing distributed and fault-tolerant application
 _Distributed transactions provide a mechanism for ensuring consistency of data updates in the presence of concurrent access and partial failures._
 
 - [Atomikos](https://github.com/atomikos/transactions-essentials) - Provides transactions for REST, SOA and microservices with support for JTA and XA.
-- [Bitronix](https://github.com/bitronix/btm) - Simple but complete implementation of the JTA 1.1 API.
+- [Bitronix](https://github.com/scalar-labs/btm) - Simple but complete implementation of the JTA 1.1 API.
 - [Narayana](https://github.com/jbosstm/narayana) - Provides support for traditional ACID and compensation transactions, also complies with JTA, JTS and other standards.
 - [Seata](https://github.com/apache/incubator-seata) - Delivers high performance and easy to use distributed transaction services under a microservices architecture.
 
@@ -469,8 +469,8 @@ _Libraries related to the financial domain._
 - [Cassandre](https://github.com/cassandre-tech/cassandre-trading-bot) - Trading bot framework.
 - [iban-commons](https://github.com/SpeedBankingDe/iban-commons) - Zero-dependency IBAN and BIC toolkit with allocation-free validation plus parsing and formatting for 127 countries.
 - [Joda-Money](https://github.com/JodaOrg/joda-money) - Basic currency and money classes and algorithms not provided by the JDK.
-- [nablatensor](https://github.com/nablatensor-dev/nablatensor) - Adjoint automatic differentiation for quantitative finance; records a valuation once and replays the tape to get a price and every Greek from one reverse sweep, on CPU, SIMD or GPU.
-- [OpenGamma Strata](https://github.com/OpenGamma/Strata) - Analytics and market risk library for financial products.
+- [nablatensor](https://github.com/nablatensor-dev/quant) - Adjoint automatic differentiation for quantitative finance; records a valuation once and replays the tape to get a price and every Greek from one reverse sweep, on CPU, SIMD or GPU.
+- [OpenGamma Strata](https://github.com/tradingtechnologies/Strata) - Analytics and market risk library for financial products.
 - [PesaFlow4J](https://github.com/JoseModi97/pesaflow4j) - Dependency-free SDK for the Kenya PesaFlow/eCitizen PaymentAPI, including M-Pesa STK push and webhook signature verification.
 - [Philadelphia](https://github.com/paritytrading/philadelphia) - Low-latency financial information exchange.
 - [Stripe](https://github.com/stripe/stripe-java) - Integration with the Stripe API.
@@ -522,7 +522,7 @@ _Frameworks that support the development of games._
 - [Litiengine](https://github.com/gurkenlabs/litiengine) - AWT-based, lightweight 2D game engine.
 - [LWJGL](https://github.com/LWJGL/lwjgl3) - Robust framework that abstracts libraries like OpenGL/CL/AL.
 - [Pathetic](https://github.com/bsommerfeld/pathetic) - A highly configurable 3D A\* pathfinding library that uses specific optimizations for high performance.
-- [vulkan4j](https://github.com/chuigda/vulkan4j) - Vulkan, OpenGL ES2 and GLFW Memory Allocator bindings.
+- [vulkan4j](https://github.com/club-doki7/vulkan4j) - Vulkan, OpenGL ES2 and GLFW Memory Allocator bindings.
 
 ### Geospatial
 
@@ -580,7 +580,7 @@ _Libraries that assist with creating HTTP requests and/or binding responses._
 - [Ribbon](https://github.com/Netflix/ribbon) - Client-side IPC library that is battle-tested in the cloud.
 - [Riptide](https://github.com/zalando/riptide) - Client-side response routing for Spring's RestTemplate.
 - [unirest-java](https://github.com/Kong/unirest-java) - Simplified, lightweight HTTP client library.
-- [JQuickCurl](https://github.com/paohaijiao-jquick/jquick-curl) - Executes HTTP requests from cURL syntax through annotations, XML configuration and dynamic proxy clients.
+- [JQuickCurl](https://github.com/dromara/jquick-curl) - Executes HTTP requests from cURL syntax through annotations, XML configuration and dynamic proxy clients.
 
 ### IDE
 
@@ -647,7 +647,7 @@ _Libraries for serializing and deserializing JSON to and from Java objects._
 - [Yasson](https://github.com/eclipse-ee4j/yasson) - Binding layer between classes and JSON documents similar to JAXB.
 - [Jolt](https://github.com/bazaarvoice/jolt) - JSON to JSON transformation tool.
 - [JsonPath](https://github.com/json-path/JsonPath) - Extract data from JSON using XPATH-like syntax.
-- [JsonSurfer](https://github.com/jsurfer/JsonSurfer) - Streaming JsonPath processor dedicated to processing big and complicated JSON data.
+- [JsonSurfer](https://github.com/wanglingsong/JsonSurfer) - Streaming JsonPath processor dedicated to processing big and complicated JSON data.
 
 ### JVM and JDK
 
@@ -655,7 +655,7 @@ _Current implementations of the JVM/JDK._
 
 - [Eclipse Temurin](https://github.com/adoptium/temurin-build) - OpenJDK distribution from the Eclipse Adoptium project.
 - [Corretto](https://aws.amazon.com/corretto/) - No-cost, multiplatform, production-ready distribution of OpenJDK by Amazon. (GPL-2.0-only WITH Classpath-exception-2.0)
-- [Dragonwell8](https://github.com/alibaba/dragonwell8) - Downstream version of OpenJDK optimized for online e-commerce, financial, logistics applications.
+- [Dragonwell8](https://github.com/dragonwell-project/dragonwell8) - Downstream version of OpenJDK optimized for online e-commerce, financial, logistics applications.
 - [Graal](https://github.com/oracle/graal) - Polyglot embeddable JVM. (GPL-2.0-only WITH Classpath-exception-2.0)
 - [Liberica JDK](https://bell-sw.com) - Built from OpenJDK, thoroughly tested and passed the JCK. (GPL-2.0-only WITH Classpath-exception-2.0)
 - [OpenJ9](https://github.com/eclipse-openj9/openj9) - High performance, enterprise-calibre, flexibly licensed, openly-governed cross-platform JVM extending and augmenting the runtime technology components from the Eclipse OMR and OpenJDK project.
@@ -689,7 +689,7 @@ _Tools that provide specific statistical algorithms for learning from data._
 - [Deeplearning4j](https://github.com/deeplearning4j/deeplearning4j) - Distributed and multi-threaded deep learning library.
 - [DJL](https://github.com/deepjavalibrary/djl) - High-level and engine-agnostic framework for deep learning.
 - [H2O](https://github.com/h2oai/h2o-3) - Analytics engine for statistics over big data.
-- [Intelligent java](https://github.com/Barqawiz/IntelliJava) - Seamlessly integrate with remote deep learning and language models programmatically.
+- [Intelligent java](https://github.com/intelligentnode/IntelliJava) - Seamlessly integrate with remote deep learning and language models programmatically.
 - [JSAT](https://github.com/EdwardRaff/JSAT) - Algorithms for pre-processing, classification, regression, and clustering with support for multi-threaded execution.
 - [LIBSVM](https://github.com/cjlin1/libsvm) - Support vector machine library with Java bindings and command-line tools.
 - [Neureka](https://github.com/Gleethos/neureka) - A lightweight, platform independent, OpenCL accelerated nd-array/tensor library.
@@ -765,7 +765,7 @@ _Tools that observe/monitor applications in production by providing telemetry._
 - [Datadog](https://github.com/DataDog/dd-trace-java) - Modern monitoring & analytics.
 - [Dropwizard Metrics](https://github.com/dropwizard/metrics) - Expose metrics via JMX or HTTP and send them to a database.
 - [Glowroot](https://github.com/glowroot/glowroot) - Open-source Java APM.
-- [HertzBeat](https://github.com/dromara/hertzbeat) - Real-time monitoring system with custom-monitor and agentless.
+- [HertzBeat](https://github.com/apache/hertzbeat) - Real-time monitoring system with custom-monitor and agentless.
 - [hippo4j](https://github.com/opengoofy/hippo4j/blob/develop/README-EN.md) - Dynamic and observable thread pool framework.
 - [inspectIT Ocelot](https://github.com/inspectIT/inspectit-ocelot) - Java agent that collects application performance, tracing and behavioral data.
 - [JavaMelody](https://github.com/javamelody/javamelody) - Performance monitoring and profiling.
@@ -773,7 +773,7 @@ _Tools that observe/monitor applications in production by providing telemetry._
 - [Micrometer](https://github.com/micrometer-metrics/micrometer) - Vendor-neutral metrics/observability facade for the most popular metrics/observability libraries.
 - [Micrometer Tracing](https://github.com/micrometer-metrics/tracing) - Vendor-neutral distributed tracing facade for the most popular tracer libraries.
 - [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-java) - Instrument, generate, collect, and export telemetry data to help you analyze your software’s performance and behavior.
-- [Pinpoint](https://github.com/naver/pinpoint) - Open-source APM tool.
+- [Pinpoint](https://github.com/pinpoint-apm/pinpoint) - Open-source APM tool.
 - [Prometheus](https://github.com/prometheus/client_java) - Provides a multi-dimensional data model, DSL, autonomous server nodes and much more.
 - [Sentry](https://github.com/getsentry/sentry-java) - Integration with [Sentry](https://github.com/getsentry/sentry), an application error tracking and performance analysis platform.
 - [SPM](https://github.com/sematext/sematext-agent-java) - Performance monitor with distributing transaction tracing for JVM apps.
@@ -811,7 +811,7 @@ _Libraries for building network clients and servers._
 - [Atmosphere](https://github.com/Atmosphere/atmosphere) - Real-time transport framework supporting WebSocket, SSE, gRPC and WebTransport.
 - [dnsjava](https://github.com/dnsjava/dnsjava) - Java implementation of the DNS protocol.
 - [Dubbo](https://github.com/apache/dubbo) - High-performance RPC framework.
-- [Grizzly](https://github.com/eclipse-ee4j/grizzly) - NIO framework. Used as a network layer in Glassfish.
+- [Grizzly](https://github.com/eclipse-ee4j/glassfish-grizzly) - NIO framework. Used as a network layer in Glassfish.
 - [gRPC-java](https://github.com/grpc/grpc-java) - RPC framework based on protobuf and HTTP/2.
 - [java-ngrok](https://github.com/alexdlaird/java-ngrok) - Java wrapper for ngrok; programmatic tunnels for ingress, webhooks, demos, and APIs.
 - [Java-WebSocket](https://github.com/TooTallNate/Java-WebSocket) - Lightweight WebSocket client and server implementation.
@@ -826,7 +826,7 @@ _Libraries for building network clients and servers._
 - [Undertow](https://github.com/undertow-io/undertow) - Web server providing both blocking and non-blocking APIs based on NIO. Used as a network layer in WildFly.
 - [urnlib](https://github.com/slub/urnlib) - Represent, parse and encode URNs, as in RFC 2141.
 - [Fluency](https://github.com/komamitsu/fluency) - High throughput data ingestion logger to Fluentd and Fluent Bit.
-- [WebSocket4Java](https://github.com/tuyucheng777/WebSocket4Java) - WebSocket framework based on JDK NIO and virtual threads, with zero third-party dependencies at runtime.
+- [WebSocket4Java](https://github.com/foundry4j/foundry4j-websocket) - WebSocket framework based on JDK NIO and virtual threads, with zero third-party dependencies at runtime.
 
 ### ORM
 
@@ -885,7 +885,7 @@ _Tools for performance analysis, profiling and benchmarking._
 - [Heap Seance](https://github.com/SegfaultSorcerer/heap-seance) - Memory leak diagnostics that orchestrates jcmd, jmap, jstat, JFR, Eclipse MAT, and async-profiler into a structured investigation workflow with confidence-based verdicts.
 - [jHiccup](https://github.com/giltene/jHiccup) - Logs and records platform JVM stalls.
 - [JDK Mission Control](https://github.com/openjdk/jmc) - Profiling and diagnostics suite for JVM applications using Java Flight Recorder.
-- [JITWatch](https://github.com/AdoptOpenJDK/jitwatch) - Analyze the JIT compiler optimisations made by the HotSpot JVM.
+- [JITWatch](https://github.com/chriswhocodes/jitwatch) - Analyze the JIT compiler optimisations made by the HotSpot JVM.
 - [JMH](https://github.com/openjdk/jmh) - Harness for building, running, and analysing nano/micro/milli/macro benchmarks written in Java and other languages targeting the JVM.
 - [LatencyUtils](https://github.com/LatencyUtils/LatencyUtils) - Utilities for latency measurement and reporting.
 - [JVM Hotpath](https://github.com/sfkamath/jvm-hotpath) - Java agent for line-level execution frequency analysis to identify algorithmic bottlenecks.
@@ -976,7 +976,7 @@ _Java proxy and gateway servers for routing and mediating traffic._
 
 _Libraries for developing reactive applications._
 
-- [Akka](https://github.com/akka/akka) - Toolkit and runtime for building concurrent, distributed, fault-tolerant and event-driven applications.
+- [Akka](https://github.com/akka/akka-core) - Toolkit and runtime for building concurrent, distributed, fault-tolerant and event-driven applications.
 - [Reactive Streams](https://github.com/reactive-streams/reactive-streams-jvm) - Provides a standard for asynchronous stream processing with non-blocking backpressure.
 - [Reactor](https://github.com/reactor/reactor) - A framework for building non-blocking applications on the JVM, providing support for reactive programming.
 - [RxJava](https://github.com/ReactiveX/RxJava) - Allows for composing asynchronous and event-based programs using observable sequences.
@@ -1020,7 +1020,7 @@ _Libraries for scientific computing, analysis and visualization._
 - [Gephi](https://github.com/gephi/gephi) - Cross-platform for visualizing and manipulating large graph networks.
 - [JFreeChart](https://github.com/jfree/jfreechart) - 2D chart library for Swing, JavaFX and server-side applications.
 - [JGraphT](https://github.com/jgrapht/jgrapht) - Graph library that provides mathematical graph-theory objects and algorithms.
-- [jSciPy](https://github.com/hissain/jscipy) - jSciPy is a Java library designed for scientific computing, offering functionalities inspired by popular scientific computing libraries. It currently provides modules for signal processing, including Butterworth filters, peak finding algorithms, and an RK4 solver for ordinary differential equations.
+- [jSciPy](https://github.com/infomity/jscipy) - jSciPy is a Java library designed for scientific computing, offering functionalities inspired by popular scientific computing libraries. It currently provides modules for signal processing, including Butterworth filters, peak finding algorithms, and an RK4 solver for ordinary differential equations.
 - [LogicNG](https://github.com/logic-ng/LogicNG) - Library for creating, manipulating and solving Boolean and Pseudo-Boolean formulas.
 - [Mines Java Toolkit](https://github.com/MinesJTK/jtk) - Library for geophysical scientific computation, visualization and digital signal analysis.
 - [Orekit](https://github.com/CS-SI/Orekit) - A low level space flight dynamics library providing basic elements (orbits, dates, attitude, frames...) and various algorithms (conversions, propagations, pointing...) to handle them.
@@ -1044,7 +1044,7 @@ _Engines that index documents for search and analysis._
 - [Elasticsearch](https://github.com/elastic/elasticsearch) - Distributed, multitenant-capable, full-text search engine with a RESTful web interface and schema-free JSON documents.
 - [Elasticsearch Java Client](https://github.com/elastic/elasticsearch-java) - Official typed Java client for Elasticsearch.
 - [OpenSearch](https://github.com/opensearch-project/OpenSearch) - Distributed search and analytics engine derived from Elasticsearch.
-- [Viglet Turing ES](https://github.com/openviglet/turing-ce) - Self-hosted enterprise search platform with faceted, semantic and hybrid search, RAG, AI agents and pluggable Solr, Elasticsearch or Lucene backends.
+- [Viglet Turing ES](https://github.com/openviglet/turing) - Self-hosted enterprise search platform with faceted, semantic and hybrid search, RAG, AI agents and pluggable Solr, Elasticsearch or Lucene backends.
 
 ### Security
 
@@ -1154,7 +1154,7 @@ _Everything related to the creation and handling of random data._
 - [jFairy](https://github.com/SkillPanel/jfairy) - Fake data generator.
 - [Instancio](https://github.com/instancio/instancio) - Automates data setup in unit tests by generating fully-populated, reproducible objects. Includes JUnit 5 extension.
 - [Randomized Testing](https://github.com/randomizedtesting/randomizedtesting) - JUnit test runner and plugins for running JUnit tests with pseudo-randomness.
-- [JMock](https://github.com/xcancloud/JMock) - JMock is a high-performance data generation and simulation component library implemented in Java.
+- [JMock](https://github.com/AngusKit/JMock) - JMock is a high-performance data generation and simulation component library implemented in Java.
 
 #### Frameworks
 
@@ -1278,7 +1278,7 @@ _Frameworks that handle the communication between the layers of a web applicatio
 - [ActiveJ](https://github.com/activej/activej) - Lightweight asynchronous framework built from the ground up for developing high-performance web applications.
 - [Apache Tapestry](https://github.com/apache/tapestry-5) - Component-oriented framework for creating dynamic, robust, highly scalable web applications.
 - [Apache Wicket](https://github.com/apache/wicket) - Component-based web application framework similar to Tapestry, with a stateful GUI.
-- [Blade](https://github.com/lets-blade/blade) - Lightweight, modular framework that aims to be elegant and simple.
+- [Blade](https://github.com/bladejava/blade) - Lightweight, modular framework that aims to be elegant and simple.
 - [Bootique](https://github.com/bootique/bootique) - Minimally opinionated framework for runnable apps.
 - [Javalin](https://github.com/javalin/javalin) - Microframework for web applications.
 - [Jooby](https://github.com/jooby-project/jooby) - Scalable, fast and modular micro-framework that offers multiple programming models.
@@ -1323,8 +1323,8 @@ _Awesome Lists related to the Java & JVM ecosystem._
 - [Awesome Microservices](https://github.com/mfornos/awesome-microservices)
 - [Awesome REST](https://github.com/marmelab/awesome-rest)
 - [Awesome Selenium](https://github.com/christian-bromann/awesome-selenium)
-- [Awesome Hybris](https://github.com/eminyagiz42/awesome-hybris)
-- [ciandcd](https://github.com/ciandcd/awesome-ciandcd)
+- [Awesome Hybris](https://github.com/eminyagiz42/awesome-sap-commerce)
+- [ciandcd](https://github.com/cicdops/awesome-ciandcd)
 - [Useful Java Links](https://github.com/Vedenin/useful-java-links)
 
 ### Communities
@@ -1345,7 +1345,7 @@ _Guides, tutorials, examples and practical references for Java developers._
 - [Java Algorithms and Clients](https://algs4.cs.princeton.edu/code)
 - [Java Concurrency Checklist](https://github.com/code-review-checklists/java-concurrency)
 - [Java Developer Roadmap](https://github.com/s4kibs4mi/java-developer-roadmap)
-- [Java Evolved](https://github.com/javaevolved/javaevolved.github.io) - Side-by-side comparisons of legacy and modern Java patterns.
+- [Java Evolved](https://github.com/brunoborges/javaevolved) - Side-by-side comparisons of legacy and modern Java patterns.
 - [Modern Java - A Guide to Java 8](https://github.com/winterbe/java8-tutorial) - Popular Java 8 guide.
 - [TheCodeForge Java Tutorials](https://thecodeforge.io/java/)
 - [Which JDK](https://github.com/whichjdk/whichjdk.com) - Overview of common JVMs with pros and cons.
