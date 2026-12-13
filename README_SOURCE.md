@@ -1077,6 +1077,7 @@ _Libraries that handle security, authentication, authorization or session manage
 - [Topaz](https://github.com/aserto-dev/topaz) - Fine-grained authorization for applications with support for RBAC, ABAC, and ReBAC.
 - [WebAuthn4J](https://github.com/webauthn4j/webauthn4j) - Server-side WebAuthn and passkey verification library.
 - [MOSS](https://github.com/mosscomputing/moss-java) - Cryptographic signing for AI agents using ML-DSA-44 post-quantum signatures, creating audit trails for attribution and compliance.
+- [TrustComponent Java SDK](https://github.com/trustcomponent/trustcomponent-java) - Verifies CAPTCHA tokens server-side and provides typed clients for monitoring, analytics, consent records, and VAT validation through a hosted service.
 
 ### Serialization
 
