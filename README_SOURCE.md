@@ -1075,6 +1075,7 @@ _Libraries that handle security, authentication, authorization or session manage
 - [Themis](https://github.com/cossacklabs/themis) - Multi-platform high-level cryptographic library provides easy-to-use encryption for protecting sensitive data: secure messaging with forward secrecy, secure data storage (AES256GCM); suits for building end-to-end encrypted applications.
 - [Tink](https://github.com/tink-crypto/tink-java) - Provides a simple and misuse-proof API for common cryptographic tasks.
 - [Topaz](https://github.com/aserto-dev/topaz) - Fine-grained authorization for applications with support for RBAC, ABAC, and ReBAC.
+- [TrustComponent Java SDK](https://github.com/trustcomponent/trustcomponent-java) - Verifies CAPTCHA tokens server-side and provides typed clients for monitoring, analytics, consent records, and VAT validation through a hosted service.
 - [WebAuthn4J](https://github.com/webauthn4j/webauthn4j) - Server-side WebAuthn and passkey verification library.
 - [MOSS](https://github.com/mosscomputing/moss-java) - Cryptographic signing for AI agents using ML-DSA-44 post-quantum signatures, creating audit trails for attribution and compliance.
 
