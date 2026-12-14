@@ -110,7 +110,7 @@ _Libraries that provide caching facilities._
 - [Ehcache](https://github.com/ehcache/ehcache3) - Distributed general-purpose cache.
 - [Infinispan](https://github.com/infinispan/infinispan) - Highly concurrent key/value datastore used for caching.
 - [JetCache](https://github.com/alibaba/jetcache) - Java cache framework with local and distributed caching, annotations and asynchronous APIs.
-- [Polar Bear Cache](https://github.com/babyblue94520/polar-bear-cache) - Spring Cache library that serves reads from per-instance local caches and broadcasts only invalidation events across instances.
+- [Polar Bear Cache](https://github.com/babyblue94520/polar-bear-cache) - Spring Cache library that serves reads from per-instance local caches and broadcasts only invalidation events across instances when an application-provided event service is configured.
 
 ### CLI
 
