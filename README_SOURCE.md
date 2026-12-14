@@ -1209,7 +1209,7 @@ _Other stuff related to testing._
 - [Selfie](https://github.com/diffplug/selfie) - Snapshot testing (inline and on disk).
 - [skipper-java](https://github.com/get-skipper/skipper-java) - Real-time test execution control via Google Spreadsheet, enabling instant toggle without code changes.
 - [Stebz](https://github.com/stebz/stebz) - Multi-approach framework for test steps managing.
-- [Open Quality Hub](https://github.com/saadfikri/OpenQualityHub) - Open-source test management and quality engineering platform with multi-framework import (JUnit, Playwright, Cypress, TestNG, Maestro), flaky test detection, AI failure analysis, and release quality gates.
+- [Open Quality Hub](https://github.com/saadfikri/OpenQualityHub) - Self-hosted test management platform for teams running JUnit, Playwright, Cypress, TestNG or Maestro. Tracks flaky tests, surfaces AI-based failure analysis, and blocks releases when pass rate drops below threshold.
 - [test-watch-maven-plugin](https://github.com/albilu/test-watch-maven-plugin) - Maven plugin providing Vitest-inspired watch mode for tests with smart selection and parallel execution.
 
 #### Mocking
