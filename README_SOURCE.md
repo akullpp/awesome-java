@@ -477,6 +477,7 @@ _Libraries related to the financial domain._
 - [ta4j](https://github.com/ta4j/ta4j) - Library for technical analysis.
 - [XChange](https://github.com/knowm/XChange) - Consistent Java API for market data and trading across cryptocurrency exchanges.
 - [Wickra](https://github.com/wickra-lib/wickra) - Technical-analysis library with 514 streaming O(1)-per-tick indicators on a native Rust core, on Maven Central as org.wickra:wickra; more indicators and incremental updates than the pure-Java ta4j.
+- [wompi-java](https://github.com/cristianamad0/wompi-java) - Unofficial integration with the Wompi payments API (Colombia), with a Spring Boot starter.
 
 ### Flat File
 
