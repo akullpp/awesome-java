@@ -321,6 +321,7 @@ _Everything that simplifies interactions with the database._
 - [Modality](https://github.com/arkanovicz/modality) - Lightweight ORM with database reverse engineering features.
 - [MongoDB Java Driver](https://github.com/mongodb/mongo-java-driver) - Official synchronous, asynchronous and reactive Java drivers for MongoDB.
 - [ObjectBox](https://github.com/objectbox/objectbox-java) - Embedded object and vector database for Java and Android.
+- [OliviaDB Java](https://github.com/OliviaDB/oliviadb-java) - Client, Spring Boot starter, Spring Data module and IMS DL/I API for OliviaDB, a hierarchical database that reads a whole aggregate in one call.
 - [Open J Proxy](https://github.com/Open-J-Proxy/ojp) - Type 3 JDBC driver and Layer 7 proxy server for decoupling applications from relational database connection management.
 - [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) - LDAPv3 compliant directory service, developed for the Java platform, providing a high performance, highly available, and secure store for the identities.
 - [Querydsl](https://github.com/querydsl/querydsl) - Typesafe unified queries.
