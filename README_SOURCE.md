@@ -162,6 +162,7 @@ _Tools that provide metrics and quality measurements._
 - [PMD](https://github.com/pmd/pmd) - Source code analysis for finding bad coding practices.
 - [RealDiff](https://github.com/issacnitin/RealDiff) - Compares runtime method arguments and return values across Git revisions by running existing Maven or Gradle tests.
 - [RefactorFirst](https://github.com/jimbethancourt/RefactorFirst) - Identifies and prioritizes God Classes and Highly Coupled classes.
+- [sb4-upgrade-scanner](https://github.com/ViperThanks/sb4-upgrade-scanner) - Static readiness scanner for JDK 8 through 25 and Spring Boot 3 to 4 migrations across Maven and Gradle projects.
 - [SonarJava](https://github.com/SonarSource/sonar-java) - Static analyzer for SonarQube & SonarLint. (LGPL-3.0-only)
 - [Spoon](https://github.com/INRIA/spoon) - Library for analyzing and transforming Java source code.
 - [Spotbugs](https://github.com/spotbugs/spotbugs) - Static analysis of bytecode to find potential bugs.
