@@ -66,6 +66,7 @@ _Libraries and frameworks for building chatbots and messaging-platform bots._
 - [JBot](https://github.com/rampatra/jbot) - Framework for building chatbots.
 - [JDA](https://github.com/discord-jda/JDA) - Wrapping of the Discord REST API and its WebSocket events.
 - [Nyagram](https://github.com/kaleert/nyagram) - Reactive, type-safe framework for Telegram bots based on Spring Boot 3 and Java 21.
+- [Telegram-bot](https://github.com/Tiwarikrishna14/Telegram-bot) - Self-hosted platform for managing multiple Telegram bots with configurable features, persistent conversations and encrypted credentials.
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) - Java library for building bots with the Telegram Bot API.
 
 ### Build
