@@ -67,6 +67,7 @@ _Libraries and frameworks for building chatbots and messaging-platform bots._
 - [JDA](https://github.com/discord-jda/JDA) - Wrapping of the Discord REST API and its WebSocket events.
 - [Nyagram](https://github.com/kaleert/nyagram) - Reactive, type-safe framework for Telegram bots based on Spring Boot 3 and Java 21.
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) - Java library for building bots with the Telegram Bot API.
+- [yoio-motor](https://github.com/bitchballout/yoio-motor) - Rule-based Portuguese chatbot engine using Markov chains, POS tagging, TF-IDF and BM25, with no LLM.
 
 ### Build
 
@@ -800,7 +801,6 @@ _Libraries that specialize in processing text._
 - [DKPro](https://github.com/dkpro/dkpro-core) - Collection of reusable NLP tools for linguistic pre-processing, machine learning, lexical resources, etc.
 - [Hypherator](https://github.com/ejossev/hypherator-java) - Java hyphenation library with iterator-like interface. Can be used out-of-the box - dictionaries for multiple languages are bundled in.
 - [LingPipe](https://alias-i.com/lingpipe/) - Toolkit for tasks ranging from POS tagging to sentiment analysis.
-- [yoio-motor](https://github.com/bitchballout/yoio-motor) - Rule-based Portuguese chatbot engine using Markov chains, POS tagging, TF-IDF and BM25, with no LLM.
 
 ### Networking
 
