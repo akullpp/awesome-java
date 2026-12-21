@@ -67,6 +67,7 @@ _Libraries and frameworks for building chatbots and messaging-platform bots._
 - [JDA](https://github.com/discord-jda/JDA) - Wrapping of the Discord REST API and its WebSocket events.
 - [Nyagram](https://github.com/kaleert/nyagram) - Reactive, type-safe framework for Telegram bots based on Spring Boot 3 and Java 21.
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) - Java library for building bots with the Telegram Bot API.
+- [yoio-motor](https://github.com/bitchballout/yoio-motor) - Rule-based Portuguese chatbot engine using Markov chains, POS tagging, TF-IDF and BM25, with no LLM.
 
 ### Build
 
