@@ -950,6 +950,7 @@ _Frameworks that are suites of multiple libraries encompassing several categorie
 
 #### Other
 
+- [AppRook](https://github.com/approok/AppRook) - Modular Java backend framework with local and clustered EventBus messaging, HTTP routing, distributed caching and data providers.
 - [CUBA Platform](https://github.com/jmix-framework/jmix) - High-level framework for developing enterprise applications with a rich web interface, based on Spring, EclipseLink and Vaadin.
 - [Light-4J](https://github.com/networknt/light-4j/) - Fast, lightweight and productive microservices framework with built-in security.
 - [Spring Framework](https://github.com/spring-projects/spring-framework) - Comprehensive application framework for building Java applications.
