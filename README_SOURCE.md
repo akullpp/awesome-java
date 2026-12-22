@@ -1425,6 +1425,7 @@ _Sites to read._
 - [Javalobby](https://dzone.com/java-jdk-development-tutorials-tools-news)
 - [JavaWorld](https://www.javaworld.com)
 - [JAXenter](https://jaxenter.com)
+- [JVM Weekly](https://www.jvm-weekly.com) - Weekly newsletter on the JVM ecosystem, covering JDK releases and JEPs, OpenJDK projects, Kotlin, Scala and GraalVM.
 - [RebelLabs](https://zeroturnaround.com/rebellabs)
 - [TheServerSide.com](https://www.theserverside.com)
 - [Vanilla Java](https://vanilla-java.github.io)
