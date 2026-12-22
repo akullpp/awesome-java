@@ -356,6 +356,7 @@ _Libraries that handle decentralization tasks._
 - [java-tron](https://github.com/tronprotocol/java-tron) - Implementation of the Tron Protocol, whic utilizes blockchains to develop decentralized applications.
 - [bitcoinj](https://github.com/bitcoinj/bitcoinj) - Library for working with the Bitcoin protocol and network.
 - [web3j](https://github.com/LFDT-web3j/web3j) - Java and Android library for integrating with Ethereum-compatible blockchains.
+- [jNano](https://github.com/koczadly/jNano) - Library for the Nano (XNO) cryptocurrency: node RPC and WebSocket clients, offline block signing, work generation and unit conversion.
 
 ### Decompilation
 
