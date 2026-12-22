@@ -45,7 +45,7 @@ _Frameworks for building applications with AI, agents and knowledge-based system
 - [liter-llm](https://github.com/xberg-io/liter-llm) - Provides a Java binding for a unified LLM API client across multiple providers.
 - [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) - Enables applications to interact with AI models and tools through a standardized interface (i.e. Model Context Protocol), supporting both synchronous and asynchronous communication patterns.
 - [Protégé](https://github.com/protegeproject/protege) - Provides an ontology editor and a framework to build knowledge-based systems.
-- [Regulus](https://github.com/neul-labs/regulus) - Google ADK plugin suite that adds runtime compliance profiles, audit envelopes and GRC adapters for regulated Java AI agents.
+- [Regulus](https://github.com/esploro-group/regulus) - Google ADK plugin suite that adds runtime compliance profiles, audit envelopes and GRC adapters for regulated Java AI agents.
 - [simple-openai](https://github.com/sashirestela/simple-openai) - Library to use the OpenAI API (and compatible ones) in the simplest possible way.
 - [Spring AI](https://github.com/spring-projects/spring-ai) - Application framework for AI engineering for Spring.
 - [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) - Agentic AI framework built on Spring AI with model, tool, RAG and workflow integrations.
