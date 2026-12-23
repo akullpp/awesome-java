@@ -644,7 +644,7 @@ _Libraries for serializing and deserializing JSON to and from Java objects._
 - [Jackson](https://github.com/FasterXML/jackson) - Similar to GSON, but offers performance gains if you need to instantiate the library more often.
 - [JSON-io](https://github.com/jdereg/json-io) - Convert Java to JSON/TOON and back. Supports complex object graphs, cyclic references, and TOON format for 40-50% LLM token savings.
 - [Moshi](https://github.com/square/moshi) - Modern JSON library, less opinionated and uses built-in types like List and Map.
-- [nanojson](https://github.com/mmastrac/nanojson) - JSON parser and writer for Java
+- [nanojson](https://github.com/mmastrac/nanojson) - JSON parser and writer for Java.
 - [Yasson](https://github.com/eclipse-ee4j/yasson) - Binding layer between classes and JSON documents similar to JAXB.
 - [Jolt](https://github.com/bazaarvoice/jolt) - JSON to JSON transformation tool.
 - [JsonPath](https://github.com/json-path/JsonPath) - Extract data from JSON using XPATH-like syntax.
