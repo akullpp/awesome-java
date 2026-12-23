@@ -729,6 +729,7 @@ _Tools for creating and managing microservices._
 
 - [Armeria](https://github.com/line/armeria) - Asynchronous RPC/REST client/server library built on top of Java 8, Netty, HTTP/2, Thrift and gRPC.
 - [Eureka](https://github.com/Netflix/eureka) - REST-based service registry for resilient load balancing and failover.
+- [Graftcode](https://github.com/grft-dev/graftcode) - Cross-language runtime for calling public methods remotely or in-memory across .NET, JVM, Node.js, Python, PHP, and Ruby via generated strongly typed packages.
 - [gRPC Spring](https://github.com/grpc-ecosystem/grpc-spring) - Spring Boot integration for building gRPC clients and servers.
 - [Helidon](https://github.com/helidon-io/helidon) - Two-style approach for writing microservices: Functional-reactive and as an implementation of MicroProfile.
 - [Micronaut](https://github.com/micronaut-projects/micronaut-core) - Modern full-stack framework with focus on modularity, minimal memory footprint and startup time.
