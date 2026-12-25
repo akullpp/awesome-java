@@ -1346,6 +1346,7 @@ _Guides, tutorials, examples and practical references for Java developers._
 - [Java Concurrency Checklist](https://github.com/code-review-checklists/java-concurrency)
 - [Java Developer Roadmap](https://github.com/s4kibs4mi/java-developer-roadmap)
 - [Java Evolved](https://github.com/javaevolved/javaevolved.github.io) - Side-by-side comparisons of legacy and modern Java patterns.
+- [Java Support Dates](https://versiondude.net/support/java) - Oracle JDK release lines with latest patch, end-of-life date and LTS status, refreshed from endoflife.date.
 - [Modern Java - A Guide to Java 8](https://github.com/winterbe/java8-tutorial) - Popular Java 8 guide.
 - [TheCodeForge Java Tutorials](https://thecodeforge.io/java/)
 - [Which JDK](https://github.com/whichjdk/whichjdk.com) - Overview of common JVMs with pros and cons.
