@@ -1346,6 +1346,7 @@ _Guides, tutorials, examples and practical references for Java developers._
 - [Java Concurrency Checklist](https://github.com/code-review-checklists/java-concurrency)
 - [Java Developer Roadmap](https://github.com/s4kibs4mi/java-developer-roadmap)
 - [Java Evolved](https://github.com/javaevolved/javaevolved.github.io) - Side-by-side comparisons of legacy and modern Java patterns.
+- [Java Internals Visual Guide](https://invincible2511.github.io/java-internals-visual-guide/) - How the JVM works underneath, from bytecode and the JIT to garbage collection and virtual threads, with diagrams and runnable examples.
 - [Modern Java - A Guide to Java 8](https://github.com/winterbe/java8-tutorial) - Popular Java 8 guide.
 - [TheCodeForge Java Tutorials](https://thecodeforge.io/java/)
 - [Which JDK](https://github.com/whichjdk/whichjdk.com) - Overview of common JVMs with pros and cons.
