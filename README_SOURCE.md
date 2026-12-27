@@ -647,6 +647,7 @@ _Libraries for serializing and deserializing JSON to and from Java objects._
 - [Yasson](https://github.com/eclipse-ee4j/yasson) - Binding layer between classes and JSON documents similar to JAXB.
 - [Jolt](https://github.com/bazaarvoice/jolt) - JSON to JSON transformation tool.
 - [JsonPath](https://github.com/json-path/JsonPath) - Extract data from JSON using XPATH-like syntax.
+- [JSON Masker](https://github.com/Breus/json-masker) - Masks values by key or JSONPath without parsing the JSON into objects.
 - [JsonSurfer](https://github.com/jsurfer/JsonSurfer) - Streaming JsonPath processor dedicated to processing big and complicated JSON data.
 
 ### JVM and JDK
