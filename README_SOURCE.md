@@ -1265,6 +1265,7 @@ _Utilities that help create the development shell environment and switch between
 _Libraries that analyze the content of websites._
 
 - [Apache Nutch](https://github.com/apache/nutch) - Highly extensible, highly scalable web crawler for production environments.
+- [Browser4](https://github.com/platonai/Browser4) - JVM browser automation and crawling framework driving Chrome, Edge, Brave and other CDP-speaking engines through a CLI, REST API and MCP server, with ARIA snapshots and X-SQL extraction.
 - [crawlberg](https://github.com/xberg-io/crawlberg) - Crawls and scrapes websites through a Java binding with Markdown conversion and optional browser rendering.
 - [jsoup](https://github.com/jhy/jsoup) - Scrapes, parses, manipulates and cleans HTML.
 - [Norconex Crawler](https://github.com/Norconex/crawler) - Modular web and file-system crawler with embedded Java APIs, official Docker images and a browser-based configurator.
