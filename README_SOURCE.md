@@ -470,6 +470,7 @@ _Libraries related to the financial domain._
 - [iban-commons](https://github.com/SpeedBankingDe/iban-commons) - Zero-dependency IBAN and BIC toolkit with allocation-free validation plus parsing and formatting for 127 countries.
 - [Joda-Money](https://github.com/JodaOrg/joda-money) - Basic currency and money classes and algorithms not provided by the JDK.
 - [nablatensor](https://github.com/nablatensor-dev/nablatensor) - Adjoint automatic differentiation for quantitative finance; records a valuation once and replays the tape to get a price and every Greek from one reverse sweep, on CPU, SIMD or GPU.
+- [Open Exchange match](https://github.com/openexch/match) - Exchange matching engine with price-time priority that runs as a three-node replicated state machine on Aeron Cluster.
 - [OpenGamma Strata](https://github.com/OpenGamma/Strata) - Analytics and market risk library for financial products.
 - [PesaFlow4J](https://github.com/JoseModi97/pesaflow4j) - Dependency-free SDK for the Kenya PesaFlow/eCitizen PaymentAPI, including M-Pesa STK push and webhook signature verification.
 - [Philadelphia](https://github.com/paritytrading/philadelphia) - Low-latency financial information exchange.
