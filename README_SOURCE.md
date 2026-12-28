@@ -1181,6 +1181,7 @@ _Tools for integration, service and contract testing._
 - [kubetest4j](https://github.com/skodjob/kubetest4j) - Declarative, annotation-based testing library for Kubernetes and OpenShift with automatic resource lifecycle management, multi-cluster support, and integrated log collection.
 - [Pact JVM](https://github.com/pact-foundation/pact-jvm) - Consumer-driven contract testing.
 - [REST Assured](https://github.com/rest-assured/rest-assured) - DSL for easy testing of REST/HTTP services.
+- [Test Support Library](https://github.com/mibrahim-iti/test-support-lib) - Starts databases, message brokers, WireMock and emulated AWS services for JUnit tests with one annotation, with or without Spring.
 - [Testcontainers](https://github.com/testcontainers/testcontainers-java) - Provides throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container.
 - [WebTau](https://github.com/testingisdocumenting/webtau) - Test across REST-API, Graph QL, Browser, Database, CLI and Business Logic with consistent set of matchers and concepts.
 - [weld-testing](https://github.com/weld/weld-testing) - Set of test framework extensions (JUnit 4, JUnit 5, Spock) to enhance the testing of CDI components via Weld. Supports Weld 5.
