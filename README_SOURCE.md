@@ -1238,6 +1238,7 @@ _Libraries which provide general utility functions._
 - [cactoos](https://github.com/yegor256/cactoos) - Collection of object-oriented primitives.
 - [fswatch](https://github.com/vorburger/ch.vorburger.fswatch) - Micro library to watch for directory file system changes, simplifying java.nio.file.WatchService.
 - [Guava](https://github.com/google/guava) - Collections, caching, primitives support, concurrency libraries, common annotations, string processing, I/O, and more.
+- [Home Project Calculators JVM](https://github.com/instabids/home-project-calculators-jvm) - Zero-dependency Java 21 library of 36 residential trade geometry and material-sizing calculators plus Open Home Quote Standard (OHQS) v1 offline validators.
 - [ISBN core](https://github.com/ladutsko/isbn-core) - A small library that contains a representation object of ISBN-10 and ISBN-13 and tools to parse, validate and format one.
 - [JEmoji](https://github.com/felldo/JEmoji) - An auto-generated emoji library that provides type-safe direct access to emojis and alias support for Discord, Slack, GitHub and many more features.
 - [Java Diff Utils](https://github.com/java-diff-utils/java-diff-utils) - Utilities for text or data comparison and patching.
