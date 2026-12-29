@@ -952,6 +952,7 @@ _Frameworks that are suites of multiple libraries encompassing several categorie
 
 - [CUBA Platform](https://github.com/jmix-framework/jmix) - High-level framework for developing enterprise applications with a rich web interface, based on Spring, EclipseLink and Vaadin.
 - [Light-4J](https://github.com/networknt/light-4j/) - Fast, lightweight and productive microservices framework with built-in security.
+- [Mugsun Boot](https://github.com/mugsun/mugsun-boot) - Modular enterprise backend built on JDK 21 and Spring Boot 4 with multi-tenant RBAC, six-dialect single-baseline Flyway migrations, SM2/SM3/SM4 cryptography, and pluggable AI, GIS and analytics modules.
 - [Spring Framework](https://github.com/spring-projects/spring-framework) - Comprehensive application framework for building Java applications.
 
 ### Processes
