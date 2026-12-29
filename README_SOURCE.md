@@ -867,7 +867,7 @@ _Tools to help with PDF files._
 - [DynamicReports](https://github.com/dynamicreports/dynamicreports) - Simplifies JasperReports.
 - [Eclipse BIRT](https://github.com/eclipse-birt/birt) - Report engine for creating PDF and other formats (DOCX, XLSX, HTML, etc) using Eclipse-based visual editor.
 - [flyingsaucer](https://github.com/flyingsaucerproject/flyingsaucer) - XML/XHTML and CSS 2.1 renderer. (LGPL-2.1-or-later)
-- [GraphCompose](https://github.com/DemchaAV/GraphCompose) - Declarative engine for structured business PDFs with semantic layout, atomic pagination, theme tokens, and native vector charts.
+- [GraphCompose](https://github.com/DemchaAV/GraphCompose) - Declarative engine that lays out and paginates typed Java content into PDF, DOCX and PPTX, with layout snapshot and visual diff tests.
 - [iText](https://github.com/itext/itext-java) - Creates PDF files programmatically.
 - [JasperReports](https://github.com/Jaspersoft/jasperreports) - Complex reporting engine.
 - [jquick-pdf](https://github.com/paohaijiao/jquick-pdf) - Generates PDFs from HTML-like templates and ECharts-style charts using iText 7, without a browser dependency.
