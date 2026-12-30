@@ -75,6 +75,7 @@ _Tools that handle the build cycle and dependencies of an application._
 - [Apache Maven](https://github.com/apache/maven) - Declarative build and dependency management that favors convention over configuration. It might be preferable to Apache Ant, which uses a rather procedural approach and can be difficult to maintain.
 - [Bazel](https://github.com/bazelbuild/bazel) - Tool from Google that builds code quickly and reliably.
 - [Buck2](https://github.com/facebook/buck2) - Encourages the creation of small, reusable modules consisting of code and resources.
+- [Deder](https://github.com/sake92/deder) - Client-server build tool for Java and Scala, configured in Pkl, with per-task locking so that terminals and IDEs can build concurrently.
 - [Dependency Analysis Gradle Plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) - Analyzes JVM and Android builds and recommends dependency and plugin changes.
 - [Docker Maven Plugin](https://github.com/fabric8io/docker-maven-plugin) - Builds and runs Docker images from Maven.
 - [Eclipse JKube](https://github.com/eclipse-jkube/jkube) - Maven and Gradle plugins for building and deploying Java applications on Kubernetes.
