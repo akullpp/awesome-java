@@ -586,6 +586,7 @@ _Libraries that assist with creating HTTP requests and/or binding responses._
 
 _Integrated development environments that try to simplify several aspects of development._
 
+- [Clew](https://github.com/RutaTang/Clew) - Open-source Integrated Understanding Environment (IUE) for reading, exploring, and understanding code on macOS and Linux, with Java highlighting, outlines, call and import graphs, and diagnostics through the Eclipse JDT language server.
 - [Eclipse Java IDE](https://www.eclipse.org) - Extensible Java IDE assembled from the Eclipse Platform, JDT and PDE. <!-- github: eclipse-platform/eclipse.platform, eclipse-platform/eclipse.platform.ui, eclipse-jdt/eclipse.jdt.core, eclipse-jdt/eclipse.jdt.ui, eclipse-jdt/eclipse.jdt.debug, eclipse-pde/eclipse.pde -->
 - [Explyt](https://github.com/explyt/explyt) - AI coding agent for JetBrains IDEs that uses IDE indexes, refactorings, test runners, static analysis and debugging for Java and Kotlin projects.
 - [IntelliJ IDEA](https://github.com/JetBrains/intellij-community) - Supports many JVM languages and provides good options for Android development. The commercial edition targets the enterprise sector.
