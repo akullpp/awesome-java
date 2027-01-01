@@ -63,6 +63,7 @@ _Frameworks that ease bean mapping._
 
 _Libraries and frameworks for building chatbots and messaging-platform bots._
 
+- [bolt-spring-boot](https://github.com/jwcarman/bolt-spring-boot) - Spring Boot starters for Slack's Bolt for Java, with annotated handler methods, Socket Mode or HTTP, and support for testing without Slack.
 - [JBot](https://github.com/rampatra/jbot) - Framework for building chatbots.
 - [JDA](https://github.com/discord-jda/JDA) - Wrapping of the Discord REST API and its WebSocket events.
 - [Nyagram](https://github.com/kaleert/nyagram) - Reactive, type-safe framework for Telegram bots based on Spring Boot 3 and Java 21.
