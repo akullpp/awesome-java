@@ -711,6 +711,7 @@ _Tools that help send messages between clients to ensure protocol independency._
 - [Apache RocketMQ](https://github.com/apache/rocketmq) - Fast, reliable, and scalable distributed messaging platform.
 - [Apache Qpid for Java](https://qpid.apache.org) - Java messaging clients and brokers implementing AMQP. <!-- github: apache/qpid-jms, apache/qpid-broker-j, apache/qpid-proton-j, apache/qpid-protonj2 -->
 - [AutoMQ](https://github.com/AutoMQ/automq) - AutoMQ is a cloud-native, serverless reinvented Kafka that is easily scalable, manage-less and cost-effective.
+- [BabelQueue](https://github.com/BabelQueue/babelqueue-java) - Codec for a language-neutral JSON queue message envelope shared with PHP, Python, Go, Node.js and .NET services.
 - [CloudEvents Java SDK](https://github.com/cloudevents/sdk-java) - Java SDK for creating, serializing and transporting CloudEvents.
 - [Emissary](https://github.com/joel-jeremy/emissary) - Simple, lightweight, yet FAST messaging library for decoupling messages (requests and events) and message handlers.
 - [Hermes](https://github.com/allegro/hermes) - Fast and reliable message broker built on top of Kafka.
