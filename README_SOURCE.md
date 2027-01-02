@@ -411,6 +411,7 @@ _Libraries and frameworks for writing distributed and fault-tolerant application
 - [JGroups](https://github.com/belaban/JGroups) - Toolkit for reliable messaging and cluster creation.
 - [resilience4j](https://github.com/resilience4j/resilience4j) - Functional fault tolerance library.
 - [ScaleCube Services](https://github.com/scalecube/scalecube-services) - Embeddable Cluster-Membership library based on SWIM and gossip protocol.
+- [StreamRune](https://github.com/StreamRune/streamrune) - CQRS and event sourcing framework that stores events in PostgreSQL or SQLite. Source-available under BSL 1.1, free up to USD 5M annual revenue.
 
 ### Distributed Transactions
 
