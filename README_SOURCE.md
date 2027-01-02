@@ -209,6 +209,7 @@ _Tools that generate patterns for repetitive code in order to reduce verbosity a
 - [Spring CRUD Generator](https://github.com/mzivkovicdev/spring-crud-generator) - Maven plugin for generating Spring Boot CRUD applications from YAML/JSON specifications.
 - [SpringBoot Generator](https://www.springboot-generator.com) - Browser-based generator producing a Spring Boot CRUD REST API and an optional Angular or React frontend as separately deployable projects, including n-ary association entities. Commercial with a free tier.
 - [Telosys](https://www.telosys.org/) - Java code-generation toolkit with a CLI and model-driven template engine. <!-- github: telosys-tools-bricks/telosys-cli, telosys-tools-bricks/telosys-tools-generator -->
+- [Coho JVM SDK](https://github.com/coho-cms/coho-delivery-sdk-jvm) - Generates typed Java classes from a content model in Coho, a commercial headless CMS with a free plan, and includes the client that reads content into them.
 
 ### Compiler-compiler
 
