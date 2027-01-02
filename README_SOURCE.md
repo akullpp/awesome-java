@@ -193,6 +193,7 @@ _Tools that generate patterns for repetitive code in order to reduce verbosity a
 - [Avaje HTTP](https://github.com/avaje/avaje-http) - Generates HTTP server adapters and declarative clients, with a lightweight JDK HTTP client.
 - [Bootify](https://bootify.io) - Browser-based Spring Boot app generation with JPA model and REST API.
 - [Chocotea](https://github.com/cleopatra27/chocotea) - Generates postman collection, environment and integration tests from java code.
+- [Coho JVM SDK](https://github.com/coho-cms/coho-delivery-sdk-jvm) - Generates typed Java classes from a content model in Coho, a commercial headless CMS with a free plan, and includes the client that reads content into them.
 - [CRUDGen](https://github.com/bariskokulu/CRUDGen) - Compile-time annotation processor generating CRUD layers, DTOs, JSON Patch, and custom HTTP endpoints for Spring Boot.
 - [DevOpsForge](https://github.com/Gohar01/devops-config-generator) - Visual generator for Spring Boot Dockerfiles and Docker Compose configurations.
 - [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) - Annotation processor for automatic DTO and Mapper generation with zero boilerplate.
